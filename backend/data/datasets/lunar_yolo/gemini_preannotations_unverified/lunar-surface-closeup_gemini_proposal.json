@@ -1,0 +1,88 @@
+{
+  "status": "PRELIMINARY_UNVERIFIED_REQUIRES_HUMAN_REVIEW",
+  "warning": "Do NOT pass directly to YOLO training. Human must draw/verify exact bboxes in CVAT.",
+  "image_name": "lunar-surface-closeup.png",
+  "created_at": "2026-12-13T09:42:35+00:00",
+  "gemini_hazards": [
+    {
+      "category": "Complex crater",
+      "type": "Complex crater",
+      "description": "Large complex overlapping crater formation in the center-left",
+      "severity": "high",
+      "approximate_image_region": "center-left",
+      "box_2d": [
+        169,
+        377,
+        425,
+        551
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Large crater",
+      "type": "Large crater",
+      "description": "Large prominent crater in the lower-left quadrant",
+      "severity": "high",
+      "approximate_image_region": "lower-left",
+      "box_2d": [
+        538,
+        217,
+        834,
+        414
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Complex crater",
+      "type": "Complex crater",
+      "description": "Large crater with dark interior shadow in the upper right",
+      "severity": "high",
+      "approximate_image_region": "upper-right",
+      "box_2d": [
+        0,
+        591,
+        233,
+        786
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Large crater",
+      "type": "Large crater",
+      "description": "Large crater cluster on the right-middle edge",
+      "severity": "high",
+      "approximate_image_region": "right-middle",
+      "box_2d": [
+        229,
+        700,
+        513,
+        881
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Medium crater",
+      "type": "Medium crater",
+      "description": "Circular impact crater in the lower center",
+      "severity": "medium",
+      "approximate_image_region": "lower-center",
+      "box_2d": [
+        739,
+        423,
+        991,
+        550
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    }
+  ]
+}

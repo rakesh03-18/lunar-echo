@@ -1,0 +1,18 @@
+{
+  "name": "LUNAR ECHO — Lunar Landing Intelligence",
+  "short_name": "LUNAR ECHO",
+  "description": "Offline-capable lunar landing intelligence showcase and mission console.",
+  "start_url": "/mission-console",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#03060d",
+  "theme_color": "#03060d",
+  "icons": [
+    {
+      "src": "/icons/lunar-echo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

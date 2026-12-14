@@ -1,0 +1,23 @@
+{
+  "model_name": "lunar_hazards_yolo.pt",
+  "architecture": "YOLOv8n (Ultralytics detect, imgsz=928)",
+  "model_version": "isro-ohrc-yolov8n-v1",
+  "training_dataset": "ISRO Chandrayaan-2 OHRC Crater & Boulder Dataset (Arpan2307/crater_boulder_detection dataset2/moon.yaml)",
+  "source_repository": "https://github.com/Arpan2307/crater_boulder_detection",
+  "lunar_trained": true,
+  "class_mapping": {
+    "0": "crater",
+    "1": "boulder"
+  },
+  "training_date": "2024 (ISRO Bharatiya Antariksh Hackathon OHRC Run custom_yolov8_model4)",
+  "validation_metrics": {
+    "best_epoch": 69,
+    "precision": 0.2182,
+    "recall": 0.3217,
+    "mAP50": 0.1942,
+    "mAP50_95": 0.0664,
+    "notes": "Metrics recorded directly from upstream runs/detect/custom_yolov8_model4/results.csv; Rock and Unknown Terrain Feature classes remain unsupported by this 2-class checkpoint until fine-tuned on expanded local annotations."
+  },
+  "weights_path": "backend/data/models/lunar_hazards_yolo.pt",
+  "weights_size_bytes": 6279449
+}

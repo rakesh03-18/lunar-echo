@@ -1,0 +1,168 @@
+{
+  "status": "PRELIMINARY_UNVERIFIED_REQUIRES_HUMAN_REVIEW",
+  "warning": "Do NOT pass directly to YOLO training. Human must draw/verify exact bboxes in CVAT.",
+  "image_name": "IMG-9243E2B95E.jpg",
+  "created_at": "2026-12-13T09:42:10+00:00",
+  "gemini_hazards": [
+    {
+      "category": "Complex crater",
+      "type": "Complex crater",
+      "description": "Primary prominent impact crater featuring a bright western inner wall, a nested interior crater, and extensive deep interior shadowing.",
+      "severity": "high",
+      "approximate_image_region": "center-left",
+      "box_2d": [
+        316,
+        179,
+        742,
+        600
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Crater",
+      "type": "Crater",
+      "description": "Nested secondary crater situated directly on the southwestern inner floor/wall of the primary large crater.",
+      "severity": "high",
+      "approximate_image_region": "center",
+      "box_2d": [
+        498,
+        287,
+        655,
+        412
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Complex crater",
+      "type": "Complex crater",
+      "description": "Elongated, irregular crater structure with crisp elevated rims and pronounced internal floor shadow.",
+      "severity": "high",
+      "approximate_image_region": "upper-right",
+      "box_2d": [
+        60,
+        642,
+        305,
+        874
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Medium crater",
+      "type": "Medium crater",
+      "description": "Deep irregular crater segment adjacent to the elongated complex crater in the upper-right.",
+      "severity": "high",
+      "approximate_image_region": "upper-right",
+      "box_2d": [
+        251,
+        829,
+        376,
+        976
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Medium crater",
+      "type": "Medium crater",
+      "description": "Degraded impact crater with shadowed interior located north of the primary central crater.",
+      "severity": "medium",
+      "approximate_image_region": "upper-center",
+      "box_2d": [
+        205,
+        472,
+        333,
+        609
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Small crater",
+      "type": "Small crater",
+      "description": "Distinct sharp circular impact pit on the flatter regolith plain east of the central crater.",
+      "severity": "medium",
+      "approximate_image_region": "center-right",
+      "box_2d": [
+        565,
+        774,
+        616,
+        825
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Small crater",
+      "type": "Small crater",
+      "description": "Small circular crater located near the western margin.",
+      "severity": "low",
+      "approximate_image_region": "mid-left",
+      "box_2d": [
+        346,
+        68,
+        406,
+        137
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Small crater",
+      "type": "Small crater",
+      "description": "Well-defined circular depression in the upper-left quadrant.",
+      "severity": "low",
+      "approximate_image_region": "upper-left",
+      "box_2d": [
+        123,
+        381,
+        180,
+        437
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Surface depression",
+      "type": "Surface depression",
+      "description": "Heavily eroded, degraded rim of an older shallow depression in the lower-left sector.",
+      "severity": "low",
+      "approximate_image_region": "lower-left",
+      "box_2d": [
+        846,
+        209,
+        972,
+        339
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Surface depression",
+      "type": "Surface depression",
+      "description": "Irregular depression with low sun shadowing directly west of the primary crater rim.",
+      "severity": "medium",
+      "approximate_image_region": "mid-left",
+      "box_2d": [
+        513,
+        110,
+        615,
+        194
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    }
+  ]
+}

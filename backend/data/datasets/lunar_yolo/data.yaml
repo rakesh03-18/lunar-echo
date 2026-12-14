@@ -1,0 +1,10 @@
+path: C:\Users\Rakesh maganageri\code\backend\data\datasets\lunar_yolo
+train: splits/train/images
+val: splits/val/images
+test: splits/test/images
+nc: 4
+names:
+  0: Crater
+  1: Boulder
+  2: Rock
+  3: Surface Hazard

@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-12-13T03:26:22+00:00",
+  "classes": {
+    "0": "Crater",
+    "1": "Boulder",
+    "2": "Rock",
+    "3": "Surface Hazard"
+  },
+  "sources": [
+    {
+      "name": "NASA LROC PDS Archive",
+      "url": "https://pds.lroc.im-ldi.com/data",
+      "use": "High-resolution LROC NAC optical imagery (0.5\u20132 m/px) for human crater/boulder annotation and YOLO training."
+    },
+    {
+      "name": "NASA LOLA Elevation Data",
+      "url": "https://imbrium.mit.edu/",
+      "use": "Lunar Orbiter Laser Altimeter DEM/GDR grids for slope, elevation, and topographic depression ground truth."
+    },
+    {
+      "name": "ISRO PRADAN (ISS-DC)",
+      "url": "https://pradan.issdc.gov.in/",
+      "use": "Chandrayaan-2 OHRC & TMC-2 high-resolution optical and DEM products for multi-illumination lunar training."
+    }
+  ],
+  "records": {}
+}

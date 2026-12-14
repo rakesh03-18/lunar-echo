@@ -1,0 +1,88 @@
+{
+  "status": "PRELIMINARY_UNVERIFIED_REQUIRES_HUMAN_REVIEW",
+  "warning": "Do NOT pass directly to YOLO training. Human must draw/verify exact bboxes in CVAT.",
+  "image_name": "lunar-crater-boulder-dem.png",
+  "created_at": "2026-12-13T09:31:45+00:00",
+  "gemini_hazards": [
+    {
+      "category": "Complex crater",
+      "type": "Complex crater",
+      "description": "Large complex crater with a deeply shadowed interior and overlapping rims.",
+      "severity": "high",
+      "approximate_image_region": "upper-left",
+      "box_2d": [
+        18,
+        0,
+        276,
+        126
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Complex crater",
+      "type": "Complex crater",
+      "description": "Large overlapping impact crater occupying the upper central region.",
+      "severity": "high",
+      "approximate_image_region": "upper-center",
+      "box_2d": [
+        51,
+        693,
+        290,
+        856
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Complex crater",
+      "type": "Complex crater",
+      "description": "Deep prominent impact crater with darkened floor.",
+      "severity": "high",
+      "approximate_image_region": "right-center",
+      "box_2d": [
+        504,
+        765,
+        715,
+        925
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Medium crater",
+      "type": "Medium crater",
+      "description": "Prominent mid-sized crater with distinct rim.",
+      "severity": "medium",
+      "approximate_image_region": "lower-left",
+      "box_2d": [
+        790,
+        137,
+        915,
+        230
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Small crater",
+      "type": "Small crater",
+      "description": "Small sharp-rimmed impact crater.",
+      "severity": "medium",
+      "approximate_image_region": "lower-center",
+      "box_2d": [
+        874,
+        456,
+        996,
+        529
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    }
+  ]
+}

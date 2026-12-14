@@ -1,0 +1,50 @@
+{
+  "status": "PRELIMINARY_UNVERIFIED_REQUIRES_HUMAN_REVIEW",
+  "warning": "Do NOT pass directly to YOLO training. Human must draw/verify exact bboxes in CVAT.",
+  "image_name": "Screenshot 2026-12-13 102317.png",
+  "created_at": "2026-12-13T06:48:44+00:00",
+  "gemini_hazards": [
+    {
+      "category": "Boulder",
+      "type": "Boulder",
+      "description": "Large prominent boulder at the lower left corner",
+      "severity": "high",
+      "approximate_image_region": "lower-left",
+      "box_2d": [
+        862,
+        28,
+        935,
+        107
+      ],
+      "confidence": null
+    },
+    {
+      "category": "Boulder",
+      "type": "Boulder",
+      "description": "Cluster of boulders in the upper left section",
+      "severity": "high",
+      "approximate_image_region": "upper-left",
+      "box_2d": [
+        24,
+        203,
+        118,
+        353
+      ],
+      "confidence": null
+    },
+    {
+      "category": "Boulder",
+      "type": "Boulder",
+      "description": "Prominent mid-sized boulder in the left-center region",
+      "severity": "high",
+      "approximate_image_region": "left-center",
+      "box_2d": [
+        240,
+        316,
+        277,
+        351
+      ],
+      "confidence": null
+    }
+  ]
+}

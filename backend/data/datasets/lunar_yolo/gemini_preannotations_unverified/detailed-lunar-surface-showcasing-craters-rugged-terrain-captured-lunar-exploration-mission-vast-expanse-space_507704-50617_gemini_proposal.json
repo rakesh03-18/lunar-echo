@@ -1,0 +1,88 @@
+{
+  "status": "PRELIMINARY_UNVERIFIED_REQUIRES_HUMAN_REVIEW",
+  "warning": "Do NOT pass directly to YOLO training. Human must draw/verify exact bboxes in CVAT.",
+  "image_name": "detailed-lunar-surface-showcasing-craters-rugged-terrain-captured-lunar-exploration-mission-vast-expanse-space_507704-50617.jpg",
+  "created_at": "2026-12-13T15:28:22+00:00",
+  "gemini_hazards": [
+    {
+      "category": "Complex crater",
+      "type": "Complex crater",
+      "description": "Large complex crater with prominent raised rim and deep interior shadow.",
+      "severity": "high",
+      "approximate_image_region": "center-left",
+      "box_2d": [
+        438,
+        281,
+        756,
+        493
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Medium crater",
+      "type": "Medium crater",
+      "description": "Prominent bowl-shaped crater on the middle-right.",
+      "severity": "high",
+      "approximate_image_region": "center-right",
+      "box_2d": [
+        539,
+        695,
+        664,
+        783
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Small crater",
+      "type": "Small crater",
+      "description": "Small crater rim in the upper central plateau.",
+      "severity": "medium",
+      "approximate_image_region": "upper-center",
+      "box_2d": [
+        318,
+        705,
+        369,
+        737
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Small crater",
+      "type": "Small crater",
+      "description": "Sharp rim small crater in the lower central area.",
+      "severity": "medium",
+      "approximate_image_region": "lower-center",
+      "box_2d": [
+        832,
+        559,
+        891,
+        593
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    },
+    {
+      "category": "Small crater",
+      "type": "Small crater",
+      "description": "Deep small impact crater in the lower-center.",
+      "severity": "medium",
+      "approximate_image_region": "lower-center",
+      "box_2d": [
+        867,
+        620,
+        939,
+        668
+      ],
+      "tile_id": "tile-full",
+      "scale": 1.0,
+      "confidence": null
+    }
+  ]
+}
